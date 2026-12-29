@@ -1,0 +1,129 @@
+
+/* ===== Bố cục ưu tiên điện thoại trước ===== */
+
+/* Phần đầu trang */
+.site-header {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 12px 16px;
+  border-bottom: 1px solid #d6dce5;
+  background-color: #ffffff;
+}
+
+.main-nav ul {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.main-nav a {
+  display: block;
+  padding: 10px 12px;
+  border-radius: 8px;
+  font-weight: 700;
+  text-decoration: none;
+  color: #1d4ed8;
+  background-color: #e8eefc;
+}
+
+.cart-link {
+  display: block;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+  color: #1b2230;
+  background-color: #ffb020;
+}
+
+/* Nội dung chính */
+main {
+  padding: 16px;
+}
+
+/* Ảnh co theo hộp chứa, giữ tỷ lệ */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.filter-panel {
+  display: none;
+  padding: 16px;
+  border: 1px solid #d6dce5;
+  border-radius: 12px;
+  background-color: #ffffff;
+}
+
+.product-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.product-card {
+  flex: 1 1 100%;
+  padding: 12px;
+  border: 1px solid #d6dce5;
+  border-radius: 12px;
+  background-color: #ffffff;
+}
+
+.add-link {
+  display: block;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+  color: #ffffff;
+  background-color: #1d4ed8;
+}
+
+/* ===== Máy tính bảng: từ 768px ===== */
+@media (min-width: 768px) {
+  .site-header {
+    padding: 12px 32px;
+  }
+
+  main {
+    padding: 24px 32px;
+  }
+
+  .product-card {
+    flex-basis: 40%;
+  }
+}
+
+/* ===== Máy tính: từ 1024px ===== */
+@media (min-width: 1024px) {
+  .site-header {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .main-nav ul {
+    flex-direction: row;
+  }
+
+  .page-layout {
+    display: flex;
+    gap: 24px;
+  }
+
+  .filter-panel {
+    display: block;
+    flex: 0 0 240px;
+  }
+
+  .products {
+    flex: 1;
+    min-width: 0;
+  }
+}
